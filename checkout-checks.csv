@@ -1,0 +1,8 @@
+"Method","Action","Expected","Observed","Result"
+"Simulated DOM","Add to cart","Cart opens","Your cart","PASS"
+"Simulated DOM","Continue shopping","Cart closes","Cart heading removed","PASS"
+"Simulated DOM","Reopen cart and select Checkout","Items retained and checkout accessible","Checkout review appeared","PASS"
+"Simulated DOM","Back to cart","Cart available for edits","Your cart","PASS"
+"Simulated DOM","Select Checkout again","Review appears again","Checkout review appeared","PASS"
+"Simulated DOM","Place demo order","Demo confirmation","Demo order complete","PASS"
+"Simulated DOM","Continue shopping and reopen cart","Cart is empty","Your cart is empty.","PASS"
